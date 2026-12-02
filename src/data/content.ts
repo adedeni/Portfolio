@@ -191,17 +191,18 @@ export const shippedProjects: ShippedProject[] = [
     name: "CopyMe.trade",
     summary: "Copy-trading app that mirrors experienced traders on your own Bybit account.",
     contribution: [
-      "The whole product: Flutter Android app, Next.js web app and Node.js backend on PostgreSQL.",
+      "The whole product: Flutter app for Android and iOS, Next.js web app and Node.js backend on PostgreSQL.",
       "Bybit integration on read-and-trade keys only, so funds stay in the user's exchange account and can't be withdrawn.",
       "A copy engine that sizes every position from a fixed dollar risk the user sets, with a preset take-profit and a stop loss that can only tighten.",
       "Protection mode that pauses copying after three losses in a row, and a trader directory showing win rate, drawdown and expectancy.",
       "Paid risk tiers on a monthly subscription.",
     ],
     stack: ["Flutter", "Next.js", "Node.js", "PostgreSQL"],
-    platforms: "Android · Web",
+    platforms: "Android · iOS · Web",
     links: [
       { label: "Website", href: "https://www.copyme.trade" },
       { label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.copyme.trade" },
+      { label: "App Store", href: "https://apps.apple.com/ng/app/copyme-trade-copy-trading/id6767155054" },
     ],
   },
   {
@@ -367,7 +368,7 @@ export const skills: { area: string; items: Skill[] }[] = [
       { name: "Flutter", usedIn: ["CopyMe.trade", "Autobiz.app", "SimServers.io", "Bubu Browser", "NCDF Group", "CDLPHUB Solutions LTD"] },
       { name: "Dart", usedIn: ["CopyMe.trade", "Autobiz.app", "SimServers.io", "Bubu Browser", "NCDF Group", "CDLPHUB Solutions LTD"] },
       { name: "Android", usedIn: ["CopyMe.trade", "Autobiz.app", "SimServers.io", "Bubu Browser"] },
-      { name: "iOS", usedIn: ["Autobiz.app", "SimServers.io"] },
+      { name: "iOS", usedIn: ["CopyMe.trade", "Autobiz.app", "SimServers.io"] },
     ],
   },
   {
