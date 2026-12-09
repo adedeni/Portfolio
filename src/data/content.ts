@@ -238,7 +238,7 @@ export const shippedProjects: ShippedProject[] = [
   },
   {
     name: "Bubu Browser",
-    summary: "Mobile browser with news aggregation and a built-in social network.",
+    summary: "Browser with news aggregation and a built-in social network, on Android and the web.",
     contribution: [
       "The whole app: Flutter client, PHP API and MySQL, with Firebase.",
       "Multi-tab browsing, bookmarks and a download manager.",
@@ -247,7 +247,7 @@ export const shippedProjects: ShippedProject[] = [
       "Verification requests, blocked users, community guidelines and in-app reporting.",
     ],
     stack: ["Flutter", "Firebase", "PHP API", "MySQL"],
-    platforms: "Android",
+    platforms: "Android · Web",
     screenshots: {
       caption: "Bubu Browser: home, profile and account menu",
       shots: [
@@ -283,6 +283,7 @@ export const shippedProjects: ShippedProject[] = [
       ],
     },
     links: [
+      { label: "Website", href: "https://bububrowser.com" },
       {
         label: "Google Play",
         href: "https://play.google.com/store/apps/details?id=com.jacombeventures.bububrowser",
