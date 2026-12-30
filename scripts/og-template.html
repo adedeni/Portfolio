@@ -1,0 +1,78 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:A;src:url(file://%ROOT%/node_modules/@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%}
+@font-face{font-family:M;src:url(file://%ROOT%/node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-500-normal.woff2) format("woff2")}
+:root{--bg:#0c2638;--ink:#eaf0f4;--ink2:#bccbd6;--ink3:#8aa0b1;--line:rgba(234,240,244,.55);--acc:#ff9159}
+*{box-sizing:border-box;margin:0}
+body{width:1200px;height:630px;background:#071a29;padding:22px;font-family:A;color:var(--ink);overflow:hidden}
+.sheet{position:relative;height:100%;background:var(--bg);border:1.5px solid var(--line);display:flex;flex-direction:column;
+ background-image:linear-gradient(rgba(234,240,244,.085) 1px,transparent 1px),linear-gradient(90deg,rgba(234,240,244,.085) 1px,transparent 1px),linear-gradient(rgba(234,240,244,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(234,240,244,.04) 1px,transparent 1px);
+ background-size:96px 96px,96px 96px,24px 24px,24px 24px}
+.strip{display:flex;justify-content:space-between;border-bottom:1.5px solid var(--line);padding:10px 26px;font:500 14px M;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);background:var(--bg)}
+.name{padding:18px 40px 0;font-weight:760;font-stretch:112.5%;letter-spacing:-.045em;line-height:.86;white-space:nowrap}
+.row{display:flex;align-items:baseline}
+.d{position:relative;display:inline-block;width:var(--o);height:var(--o);margin-right:.03em;align-self:baseline;transform:translateY(calc(var(--o) * .015))}
+.d .ring{position:absolute;inset:0;border-radius:50%;border:var(--stem) solid var(--ink);overflow:hidden}
+.d .disc{position:absolute;inset:0;border-radius:50%;overflow:hidden}
+.d .chain{position:absolute;inset:-14px;border-radius:50%;border:1.5px dashed var(--acc);opacity:.85}
+.d .tag{position:absolute;top:-24px;right:-18px;width:34px;height:34px;border-radius:50%;background:var(--bg);border:1.5px solid var(--acc);color:var(--acc);font:500 16px M;display:flex;align-items:center;justify-content:center;letter-spacing:0}
+.phone{position:absolute;left:50%;top:54%;width:42%;transform:translateX(-50%);border-radius:10px;border:3px solid #111;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+.crop{position:absolute;inset:0;background-repeat:no-repeat}
+.foot{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;gap:40px;padding:0 40px 26px}
+.tl{font-size:31px;font-weight:650;font-stretch:112%;letter-spacing:-.015em;line-height:1.12;max-width:640px}
+.tl em{font-style:normal;color:var(--acc)}
+.meta{font:500 14px M;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);line-height:1.75;text-align:right}
+.meta b{color:var(--acc);font-weight:500}
+.g{position:relative;color:transparent}.bl{display:inline-block;width:0;height:0;vertical-align:baseline}
+.win{position:absolute;border-radius:50%}
+.win .disc{position:absolute;border-radius:50%;overflow:hidden}
+.win .ring{position:absolute;inset:0;border-radius:50%;border-style:solid;border-color:var(--ink)}
+.win .chain{position:absolute;border-radius:50%;border:1.5px dashed var(--acc)}
+.win .tag{position:absolute;width:32px;height:32px;border-radius:50%;background:var(--bg);border:1.5px solid var(--acc);color:var(--acc);font:500 15px M;letter-spacing:0;display:flex;align-items:center;justify-content:center}
+.phone{position:absolute;left:50%;top:13%;width:46%;transform:translateX(-50%);border-radius:9px;border:3px solid #0a0a0a;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+.stats{margin-top:10px;font-size:19px;color:var(--ink2);font-stretch:105%}
+.stats b{color:var(--ink);font-weight:650}.stats i{font-style:normal;color:var(--ink3);margin:0 6px}
+.meta span{display:inline-flex;width:20px;height:20px;border-radius:50%;border:1.5px solid var(--acc);color:var(--acc);align-items:center;justify-content:center;font-size:11px;margin-right:6px;vertical-align:1px}
+.tl{font-size:30px;white-space:nowrap}
+</style></head><body><div class="sheet">
+<div class="strip"><span>Sheet 01 / 08 · General arrangement</span><span>Software Engineer · Full-Stack &amp; Mobile</span></div>
+<div class="name" id="name">
+ <div class="row"><span class="g" data-win="A">O</span><span class="bl"></span>lay<span class="g" data-win="B">o</span><span class="bl"></span>de</div>
+ <div class="row">Adeshina</div>
+</div>
+<div class="foot"><div><p class="tl">I build full-stack web and Flutter mobile apps.</p>
+<p class="stats"><b>50,000+</b> businesses on PMCSMS <i>·</i> <b>10,000+</b> entrepreneurs on VTUNowNow</p></div>
+<p class="meta"><span>A</span> Bubu Browser<br><span>B</span> VTUNowNow<br><b>adedeni.netlify.app</b></p></div>
+</div>
+<script>
+document.fonts.ready.then(()=>{
+const n=document.getElementById('name');const avail=1200-44-80;
+let fs=200;n.style.fontSize=fs+'px';
+const w=()=>Math.max(...[...n.querySelectorAll('.row')].map(r=>r.scrollWidth));
+fs=Math.floor(fs*avail/w());n.style.fontSize=fs+'px';
+const W={A:{bg:'#ff6a2b',html:'<img class="phone" src="file://%ROOT%/public/images/bubu-home.webp">'},
+ B:{bg:'#eef0f4',crop:{src:'file://%ROOT%/public/images/vtunownow-storefront.webp',iw:1600,ih:1000,fx:1110,fy:380,span:470}}};
+const sheet=document.querySelector('.sheet').getBoundingClientRect();
+const cv=document.createElement('canvas').getContext('2d');
+for(const g of n.querySelectorAll('.g')){
+  const cs=getComputedStyle(g);cv.font=cs.fontWeight+' '+cs.fontSize+' A';cv.fontStretch='semi-expanded';
+  // ink box of the glyph from a Range, refined with canvas metrics
+  const r=g.getBoundingClientRect();const m=cv.measureText(g.textContent);
+  const asc=m.actualBoundingBoxAscent,desc=m.actualBoundingBoxDescent;
+  const inkW=m.actualBoundingBoxLeft+m.actualBoundingBoxRight;
+  // baseline: row baseline ≈ r.top + (fontBoundingBoxAscent) 
+  const base=g.nextElementSibling.getBoundingClientRect().bottom;
+  const wd=inkW, ht=asc+desc;
+  const cx=r.left-m.actualBoundingBoxLeft+inkW/2, cy=base-asc+ht/2;
+  const stem=fs*.128*(g.textContent==='o'?0.96:1);
+  const k=g.dataset.win, el=document.createElement('span');el.className='win';
+  el.style.cssText='left:'+(cx-wd/2-sheet.left)+'px;top:'+(cy-ht/2-sheet.top)+'px;width:'+wd+'px;height:'+ht+'px';
+  const pad=fs*.07;
+  el.innerHTML='<span class="chain" style="inset:-'+pad+'px"></span><span class="disc" style="inset:'+(stem-1)+'px;background:'+W[k].bg+'">'+(W[k].html||'')+'</span><span class="ring" style="border-width:'+stem+'px"></span><span class="tag" style="top:'+(-pad-6)+'px;right:'+(-pad-6)+'px">'+k+'</span>';
+  document.querySelector('.sheet').appendChild(el);
+  if(W[k].crop){const c=W[k].crop,disc=el.querySelector('.disc'),D=disc.getBoundingClientRect().width,sc=D/c.span;
+    disc.style.backgroundImage='url('+c.src+')';disc.style.backgroundRepeat='no-repeat';
+    disc.style.backgroundSize=(c.iw*sc)+'px '+(c.ih*sc)+'px';
+    disc.style.backgroundPosition=(D/2-c.fx*sc)+'px '+(disc.getBoundingClientRect().height/2-c.fy*sc)+'px';}
+}
+document.body.dataset.ready='1';});
+</script></body></html>
